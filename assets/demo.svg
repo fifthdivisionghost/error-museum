@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="673" height="836" viewBox="0 0 673 836" role="img" aria-label="Error Museum terminal session">
+<rect x=".5" y=".5" width="672" height="835" rx="10" fill="#0d1117" stroke="#30363d"/>
+<path d="M1 36V11A10 10 0 0 1 11 1H662A10 10 0 0 1 672 11V36Z" fill="#161b22"/>
+<rect x="1" y="36" width="671" height="2" fill="#f97316"/>
+<circle cx="20" cy="19" r="6" fill="#ff5f57"/><circle cx="40" cy="19" r="6" fill="#febc2e"/><circle cx="60" cy="19" r="6" fill="#28c840"/>
+<text x="336.5" y="23" text-anchor="middle" fill="#8b949e" font-family="monospace" font-size="13">error-museum</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#e6edf3">
+<text x="24" y="64" xml:space="preserve" style="white-space:pre"><tspan fill="#8b949e">$ python3 main.py</tspan></text>
+<text x="24" y="104" xml:space="preserve" style="white-space:pre">1) SyntaxError</text>
+<text x="24" y="124" xml:space="preserve" style="white-space:pre">2) IndentationError</text>
+<text x="24" y="144" xml:space="preserve" style="white-space:pre">3) NameError</text>
+<text x="24" y="164" xml:space="preserve" style="white-space:pre">4) TypeError</text>
+<text x="24" y="184" xml:space="preserve" style="white-space:pre">5) ValueError</text>
+<text x="24" y="204" xml:space="preserve" style="white-space:pre">6) ZeroDivisionError</text>
+<text x="24" y="224" xml:space="preserve" style="white-space:pre">7) IndexError</text>
+<text x="24" y="244" xml:space="preserve" style="white-space:pre">8) KeyError</text>
+<text x="24" y="264" xml:space="preserve" style="white-space:pre">9) AttributeError</text>
+<text x="24" y="284" xml:space="preserve" style="white-space:pre">Visit an exhibit (q to quit): <tspan fill="#f97316" font-weight="bold">8</tspan></text>
+<text x="24" y="324" xml:space="preserve" style="white-space:pre">--- KeyError (while running) ---</text>
+<text x="24" y="344" xml:space="preserve" style="white-space:pre">ages = {'riya': 20}</text>
+<text x="24" y="364" xml:space="preserve" style="white-space:pre">print(ages['aman'])</text>
+<text x="24" y="404" xml:space="preserve" style="white-space:pre">Raised : KeyError</text>
+<text x="24" y="424" xml:space="preserve" style="white-space:pre">Family : KeyError &gt; LookupError &gt; Exception</text>
+<text x="24" y="444" xml:space="preserve" style="white-space:pre">Why    : The key is not in the dictionary. get() lets you give a fallback.</text>
+<text x="24" y="484" xml:space="preserve" style="white-space:pre">Fixed:</text>
+<text x="24" y="504" xml:space="preserve" style="white-space:pre">ages = {'riya': 20}</text>
+<text x="24" y="524" xml:space="preserve" style="white-space:pre">print(ages.get('aman', 'unknown'))</text>
+<text x="24" y="564" xml:space="preserve" style="white-space:pre">Output:</text>
+<text x="24" y="584" xml:space="preserve" style="white-space:pre">unknown</text>
+<text x="24" y="624" xml:space="preserve" style="white-space:pre">1) SyntaxError</text>
+<text x="24" y="644" xml:space="preserve" style="white-space:pre">2) IndentationError</text>
+<text x="24" y="664" xml:space="preserve" style="white-space:pre">3) NameError</text>
+<text x="24" y="684" xml:space="preserve" style="white-space:pre">4) TypeError</text>
+<text x="24" y="704" xml:space="preserve" style="white-space:pre">5) ValueError</text>
+<text x="24" y="724" xml:space="preserve" style="white-space:pre">6) ZeroDivisionError</text>
+<text x="24" y="744" xml:space="preserve" style="white-space:pre">7) IndexError</text>
+<text x="24" y="764" xml:space="preserve" style="white-space:pre">8) KeyError</text>
+<text x="24" y="784" xml:space="preserve" style="white-space:pre">9) AttributeError</text>
+<text x="24" y="804" xml:space="preserve" style="white-space:pre">Visit an exhibit (q to quit): <tspan fill="#f97316" font-weight="bold">q</tspan></text>
+</g>
+</svg>
